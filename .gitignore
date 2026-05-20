@@ -1,0 +1,12 @@
+.venv
+configs
+dataset/*
+!dataset/classification/
+!dataset/processed_vYolo
+dataset/processed_vYolo/*
+!dataset/processed_vYolo/classification/
+docs
+runs
+models
+notebooks/old
+src/__pycache__/*
