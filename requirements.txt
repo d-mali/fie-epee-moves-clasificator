@@ -1,0 +1,15 @@
+# Python 3.12. Install PyTorch first (CUDA 12.6 build), see INSTALL.md:
+#   pip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu126
+ultralytics==8.4.33
+mediapipe==0.10.33
+opencv-python==4.13.0.92
+opencv-contrib-python==4.13.0.92
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.2
+scikit-learn==1.8.0
+matplotlib==3.10.8
+tqdm==4.67.3
+moviepy==2.2.1
+openpyxl==3.1.5
+ipykernel==7.2.0
